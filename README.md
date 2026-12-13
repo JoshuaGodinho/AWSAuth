@@ -1,4 +1,4 @@
-# Serverless Task Manager on AWS
+# TaskPilot: Serverless Task Manager on AWS
 
 A full-stack to-do app with a React front end and a serverless Express API on AWS Lambda, backed by DynamoDB.
 
